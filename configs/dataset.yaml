@@ -1,0 +1,65 @@
+# YOLOv8 dataset configuration
+# Combines TACO + TrashNet + MJU-Waste into a unified label space
+
+path: C:/Projects/waste_detector/dataset/waste_unified
+train: images/train
+val:   images/val
+test:  images/test
+
+# 30 fine-grained classes → 7 material super-classes
+nc: 30
+
+names:
+  # PLASTIC (0-5)
+  0: plastic_bottle
+  1: plastic_bag
+  2: plastic_container
+  3: styrofoam_cup
+  4: PET_bottle
+  5: plastic_wrap
+
+  # GLASS (6-8)
+  6: glass_bottle
+  7: glass_jar
+  8: broken_glass
+
+  # METAL (9-12)
+  9: aluminum_can
+  10: tin_can
+  11: metal_lid
+  12: foil
+
+  # PAPER / CARDBOARD (13-16)
+  13: paper_cup
+  14: newspaper
+  15: cardboard_box
+  16: carton
+
+  # ORGANIC / FOOD (17-20)
+  17: food_waste
+  18: fruit_peel
+  19: leaves
+  20: wood_scrap
+
+  # E-WASTE / HAZARDOUS (21-24)
+  21: battery
+  22: electronics
+  23: lightbulb
+  24: cable
+
+  # GENERAL / MIXED (25-29)
+  25: diaper
+  26: rubber_glove
+  27: cigarette
+  28: mixed_waste
+  29: textile
+
+# Super-class grouping for bin routing
+superclass_map:
+  plastic: [0,1,2,3,4,5]
+  glass: [6,7,8]
+  metal: [9,10,11,12]
+  paper: [13,14,15,16]
+  organic: [17,18,19,20]
+  ewaste: [21,22,23,24]
+  general: [25,26,27,28,29]

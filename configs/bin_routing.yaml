@@ -1,0 +1,34 @@
+# Material → Bin routing rules
+# Edit this file to match your facility's bin setup
+
+bins:
+  recycling:
+    label: "Recycling Bin"
+    color: [0, 200, 80]
+    materials: [plastic, glass, metal, aluminum, tin, PET, HDPE]
+
+  paper:
+    label: "Paper Bin"
+    color: [200, 150, 0]
+    materials: [paper, cardboard, carton, newspaper, magazine]
+
+  organic:
+    label: "Organic Bin"
+    color: [40, 120, 30]
+    materials: [organic, food_waste, wood, leaves, fabric, textile]
+
+  hazardous:
+    label: "Hazardous Bin"
+    color: [0, 0, 220]
+    materials: [ewaste, battery, electronics, lightbulb, chemical]
+
+  general:
+    label: "General Waste"
+    color: [120, 120, 120]
+    materials: [mixed, other, unknown, styrofoam, rubber]
+
+# Boxes appear at this confidence (draw threshold)
+confidence_threshold: 0.50
+
+# Whether to show all detections or only the highest-confidence one
+show_all_detections: true

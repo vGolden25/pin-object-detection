@@ -1,0 +1,24 @@
+# Core detection
+ultralytics>=8.2.0
+opencv-python>=4.9.0
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.24
+
+# Config + data
+pyyaml>=6.0
+requests>=2.31
+tqdm>=4.66
+
+# Voice — online TTS (needs internet)
+gtts>=2.5.1
+
+# Audio playback (choose one — pygame recommended)
+pygame>=2.5.0
+# OR: sudo apt install mpg123   (no pip needed)
+
+# Voice — offline TTS fallback (no internet needed)
+# pyttsx3>=2.90
+
+# Optional: RTSP hardware decode acceleration
+# opencv-contrib-python>=4.9.0
